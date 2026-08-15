@@ -1,5 +1,11 @@
 # Video RAG
 
+
+
+https://github.com/user-attachments/assets/70a4626a-560d-43dc-8b97-5d4f25b2b8ba
+
+
+
 Ask your videos a question and jump straight to the moment that answers it.
 
 Most RAG demos search documents. This one searches footage, and it watches as well as listens. So "when did we discuss the pricing objection?" and "show me when the machine starts shaking" both land on the exact second.
@@ -37,9 +43,3 @@ Settings live in `.env`. `FRAME_INTERVAL_SEC` is the dial worth thinking about, 
 ## Rough edges
 
 Upload the same file twice and you index it twice. Videos are capped at an hour, because Whisper takes a 25MB upload and audio chunking is not built yet. Anything briefer than the sampling interval can slip past unseen.
-
-
-
-https://github.com/user-attachments/assets/ec0fccd1-c4fd-49a1-b250-e324bfd9d425
-
-
