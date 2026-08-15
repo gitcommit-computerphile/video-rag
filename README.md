@@ -37,3 +37,9 @@ Settings live in `.env`. `FRAME_INTERVAL_SEC` is the dial worth thinking about, 
 ## Rough edges
 
 Upload the same file twice and you index it twice. Videos are capped at an hour, because Whisper takes a 25MB upload and audio chunking is not built yet. Anything briefer than the sampling interval can slip past unseen.
+
+
+
+https://github.com/user-attachments/assets/ec0fccd1-c4fd-49a1-b250-e324bfd9d425
+
+
